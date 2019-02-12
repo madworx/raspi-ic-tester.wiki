@@ -4,7 +4,7 @@ Welcome to the raspi-ic-tester wiki!
 
 Minimalistic tester for integrated circuits, using Raspberry PI.
 
-![PCB](https://github.com/madworx/raspi-ic-tester/raw/master/doc/pcb-rendering-1.0.1.jpg | width=100)
+![PCB](https://github.com/madworx/raspi-ic-tester/raw/master/doc/pcb-rendering-1.0.1.jpg?s=100)
 ![Case](https://github.com/madworx/raspi-ic-tester/raw/master/doc/case-rendering-1.0.2.jpg "Case")
 
 ## Status
